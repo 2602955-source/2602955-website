@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdul Muhaiman - Personal Home Page</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color: #eef4f3;">
+<nav>
+<ul>
+<li><a href="index.html" class="active">Home</a></li>
+<li><a href="tables.html">Timetable</a></li>
+<li><a href="register.html">Register</a></li>
+<li><a href="media.html">Media</a></li>
+</ul>
+</nav>
+<div class="container">
+<!-- Main Header Section -->
+<h1 style="color: #125b69;">Abdul Muhaiman</h1>
+<h2>About Me</h2>
+<p>Hello! My name is <strong>Abdul Muhaiman</strong> (Registration No: <mark>2602955</mark>), and I am currently studying <em>BS Computer Science</em> in Semester 1 at Air University Islamabad. I previously planned to study <del>Electrical Engineering</del> <ins>Computer Science</ins>.</p>
+<p style="text-align: center;">In math and science, I enjoy formulas like E = mc<sup>2</sup> and H<sub>2</sub>O, while building structured web pages in CS-181L.</p>
+<figure>
+<svg width="140" height="140" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abdul Muhaiman Logo">
+<circle cx="70" cy="70" r="65" fill="#125b69"/>
+<text x="70" y="78" font-family="Georgia, serif" font-size="34" fill="#ffffff" text-anchor="middle">AM</text>
+</svg>
+<figcaption>Figure 1: Personal Emblem for Abdul Muhaiman (2602955)</figcaption>
+</figure>
+<h2>My Hobbies</h2>
+<ul>
+<li>Coding web pages and solving C++ programming problems</li>
+<li>Reading technology articles and exploring UI/UX design</li>
+<li>Playing cricket and chess in my free time</li>
+</ul>
+<h2>Useful Links</h2>
+<ul>
+<li><a href="https://www.au.edu.pk/" target="_blank" rel="noopener">Visit Air University Official Website</a></li>
+<li><a href="mailto:2602955@students.au.edu.pk">Send Email to Abdul Muhaiman</a></li>
+<li><a href="tables.html">View My Weekly Timetable (Task 2)</a></li>
+</ul>
+</div>
+<footer>&copy; 2026 Abdul Muhaiman · Registration 2602955</footer>
+</body>
+</html>
