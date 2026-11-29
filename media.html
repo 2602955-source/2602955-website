@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graphics and Media - Abdul Muhaiman</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="tables.html">Timetable</a></li>
+<li><a href="register.html">Register</a></li>
+<li><a href="media.html" class="active">Media</a></li>
+</ul>
+</nav>
+<div class="container">
+<h1>Graphics and Multimedia Showcase</h1>
+<h2>1. HTML5 Canvas Drawing</h2>
+<figure>
+<canvas id="houseCanvas" width="420" height="240"></canvas>
+<figcaption>Canvas house with rectangle, lines, circle, and text</figcaption>
+</figure>
+<h2>2. Scalable Vector Graphics (SVG)</h2>
+<figure>
+<svg width="420" height="240" viewBox="0 0 420 240" xmlns="http://www.w3.org/2000/svg">
+<rect x="0" y="0" width="420" height="240" fill="#e0f2fe"/>
+<circle cx="350" cy="50" r="24" fill="#f59e0b"/>
+<rect x="120" y="105" width="160" height="105" fill="#ffffff" stroke="#125b69" stroke-width="3"/>
+<polygon points="105,105 200,40 295,105" fill="#d97706"/>
+<line x1="20" y1="210" x2="400" y2="210" stroke="#15803d" stroke-width="5"/>
+<text x="200" y="232" font-family="Arial" font-size="13" fill="#0f172a" text-anchor="middle">SVG House — Abdul Muhaiman (2602955)</text>
+</svg>
+<figcaption>SVG scene using rect, circle, polygon, line, and text</figcaption>
+</figure>
+<h2>3. HTML5 Video &amp; Audio</h2>
+<figure>
+<video width="480" controls>
+<source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+</video>
+<figcaption>HTML5 Video Player</figcaption>
+</figure>
+<figure>
+<audio controls style="width: 100%;">
+<source src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3" type="audio/mpeg">
+</audio>
+<figcaption>HTML5 Audio Player</figcaption>
+</figure>
+<h2>4. Embedded Site Page (Iframe)</h2>
+<figure>
+<iframe src="index.html" width="100%" height="260" title="Embedded Home Page"></iframe>
+<figcaption>Embedded preview of index.html</figcaption>
+</figure>
+</div>
+<script>
+const ctx = document.getElementById("houseCanvas").getContext("2d");
+ctx.fillStyle = "#eef4f3"; ctx.fillRect(0, 0, 420, 240);
+ctx.fillStyle = "#ffffff"; ctx.strokeStyle = "#125b69"; ctx.lineWidth = 3;
+ctx.fillRect(120, 105, 160, 105); ctx.strokeRect(120, 105, 160, 105);
+ctx.beginPath(); ctx.moveTo(105, 105); ctx.lineTo(200, 40); ctx.lineTo(295, 105); ctx.closePath();
+ctx.fillStyle = "#d97706"; ctx.fill();
+ctx.beginPath(); ctx.arc(350, 50, 22, 0, Math.PI * 2); ctx.fillStyle = "#f59e0b"; ctx.fill();
+ctx.fillStyle = "#125b69"; ctx.font = "bold 13px Arial";
+ctx.fillText("Canvas House - Abdul Muhaiman (2602955)", 75, 230);
+</script>
+<footer>&copy; 2026 Abdul Muhaiman · Registration 2602955</footer>
+</body>
+</html>
