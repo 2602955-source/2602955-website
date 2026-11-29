@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Registration - Abdul Muhaiman</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="tables.html">Timetable</a></li>
+<li><a href="register.html" class="active">Register</a></li>
+<li><a href="media.html">Media</a></li>
+</ul>
+</nav>
+<div class="container">
+<h1>Student Registration Form</h1>
+<form action="form_result.html" method="get">
+<fieldset>
+<legend>Personal Information</legend>
+<label for="fullname">1. Full Name</label>
+<input id="fullname" name="fullname" type="text" value="Abdul Muhaiman" maxlength="50" required>
+<label for="portalpass">2. Portal Password</label>
+<input id="portalpass" name="portalpass" type="password" placeholder="Minimum 6 characters" minlength="6" required>
+<label for="email">3. University Email</label>
+<input id="email" name="email" type="email" value="2602955@students.au.edu.pk" required>
+<label for="phone">4. Mobile Number</label>
+<input id="phone" name="phone" type="tel" placeholder="0300-1234567" pattern="[0-9]{4}-[0-9]{7}" required>
+<label for="dob">5. Date of Birth</label>
+<input id="dob" name="dob" type="date" value="2007-05-15" required>
+<label for="themecolor">6. Theme Color</label>
+<input id="themecolor" name="themecolor" type="color" value="#125b69">
+<label for="portfolio">7. GitHub URL</label>
+<input id="portfolio" name="portfolio" type="url" value="https://github.com/2602955-source" required>
+</fieldset>
+<fieldset>
+<legend>Academic Information</legend>
+<label for="regno">8. Registration Number</label>
+<input id="regno" name="regno" type="number" value="2602955" min="1000000" max="9999999" required>
+<label for="confidence">9. HTML/CSS Skill (1–10)</label>
+<input id="confidence" name="confidence" type="range" min="1" max="10" value="8">
+<label for="photo">10. Upload ID Card</label>
+<input id="photo" name="photo" type="file" accept="image/*,.pdf">
+<label>11. Study Shift</label>
+<label class="inline-label"><input type="radio" name="shift" value="Morning" checked required> Morning</label>
+<label class="inline-label"><input type="radio" name="shift" value="Evening"> Evening</label>
+<label>12. Societies</label>
+<label class="inline-label"><input type="checkbox" name="society" value="Computing" checked> Computing Society</label>
+<label class="inline-label"><input type="checkbox" name="society" value="Robotics"> Robotics Club</label>
+<label for="department">Department</label>
+<select id="department" name="department" required>
+<option value="BSCS" selected>BS Computer Science (BSCS)</option>
+<option value="BSSE">BS Software Engineering (BSSE)</option>
+</select>
+<label for="city">Home City</label>
+<input id="city" name="city" list="cities" value="Islamabad" required>
+<datalist id="cities"><option value="Islamabad"><option value="Rawalpindi"><option value="Lahore"></datalist>
+<label for="remarks">Remarks</label>
+<textarea id="remarks" name="remarks" rows="3" placeholder="Additional notes..."></textarea>
+</fieldset>
+<div class="btn-group">
+<input type="submit" value="Submit Form">
+<input type="reset" value="Reset Form">
+<button type="submit" formtarget="_blank">Open Result in New Tab</button>
+</div>
+</form>
+</div>
+<footer>&copy; 2026 Abdul Muhaiman · Registration 2602955</footer>
+</body>
+</html>
